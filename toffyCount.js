@@ -17,4 +17,4 @@ const toffyCount = () => {
     return Math.round(count);
 }
 
-console.log('toffyount', toffyCount());
+console.log('toffyCount', toffyCount());
